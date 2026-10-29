@@ -1,4 +1,6 @@
 Welcome to the PixelQuest wiki!
 
 
-[text](Game-Concept)
+[home](Home)
+[Concept](Game-Concept)
+[keys](Controls)
