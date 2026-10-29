@@ -7,3 +7,7 @@
 - SPACE - crouch
 
 is not messed up at all
+
+[home](Home)
+[Concept](Game-Concept)
+[keys](Controls)
